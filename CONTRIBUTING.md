@@ -19,7 +19,8 @@ Każdy commit powinien być opisany jasno i zrozumiale.
 **Typy commitów:**
 - 'add' - dodanie nowej sekcji lub pliku
 - 'update' - aktualizacja istniejącej treści
-- 'fix' - poprawa błędu\
+- 'fix' - poprawa błędu
+- 'docs' - dokumentacja
 
 ## 3. Komunikacja
 Wszelkie pytania, propozycje zmian lub problemy zgłaszamy przez:
